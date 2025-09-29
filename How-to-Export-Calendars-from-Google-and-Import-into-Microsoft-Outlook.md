@@ -1,5 +1,3 @@
-# How to Export Calendars from Google and Import into Microsoft Outlook
-
 This guide outlines the steps required to export your Google Calendar and import it into Microsoft Outlook.
 
 
